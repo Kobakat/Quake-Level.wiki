@@ -39,10 +39,15 @@ Compared to games like Halo and Call of Duty, moving throughout the game space f
 But no matter! It was a gameplay decision from my predecessors that feels fresh and, once you master it, empowering. This was an important piece of information to learn however because now I'll know I need to adjust the scale of my level to match the gameplay design. While bigger isn't always better, I'll make sure that the player isn't staring at walls with each input.
 
 ## Weapons and pickups seem to resemble Halo 3!
-In Halo 3, weapons and other pickups are scattered throughout maps at set locations. These weapons are powerful and completely shift your gameplay. To my delighted surprise, Quake does the same thing. I feel as if this gives me as a developer far more control over the gameplay pacing and balance. In the videos I watched, I noticed how powerful splash weapons such as the grenade launcher was. I've made note that I can use the pickups to create artificial tension or ease later. As I mentioned in my analysis of the Guardian level, these pickups can act as focal points themsleves.
+In Halo 3, weapons and other pickups are scattered throughout maps at set locations. These weapons are powerful and completely shift your gameplay. To my delighted surprise, Quake does the same thing. I feel as if this gives me as a developer far more control over the gameplay pacing and balance. In the videos I watched, I noticed how powerful splash weapons such as the grenade launcher was. I've made note that I can use the pickups to create artificial tension or ease later. As I mentioned in my analysis of the Guardian level, these pickups can act as focal points themselves.
 
-## A first iteration of a top down map
+## The first iteration of a top-down map
 
-After all my research I think its time I make a quick mock up on what I want Fate to look like. I'll post the image and describe my though process below.
+After all my research I think its time I make a quick mock-up on what I want Fate to look like. I'll post the images and describe my thought process below.
+
+![Bottom Floor](/images/bot.png)
+
+![Top Floor](/images/top.png)
+
 
 
