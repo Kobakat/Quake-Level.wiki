@@ -1,0 +1,1 @@
+[Project Manifesto](https://github.com/Kobakat/Quake-Level/wiki/Project-Manifesto)
