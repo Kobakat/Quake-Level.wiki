@@ -47,7 +47,7 @@ After all my research I think its time I make a quick mock-up on what I want Fat
 
 ![Bottom Floor](https://github.com/Kobakat/Quake-Level/blob/main/images/bot.png)
 
-![Top Floor]https://github.com/Kobakat/Quake-Level/blob/main/images/top.png
+![Top Floor](https://github.com/Kobakat/Quake-Level/blob/main/images/top.png)
 
 I'll try to sum up some of my decisions briefly.
 
