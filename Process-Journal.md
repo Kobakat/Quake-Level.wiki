@@ -49,5 +49,11 @@ After all my research I think its time I make a quick mock-up on what I want Fat
 
 ![Top Floor](/images/top.png)
 
+I'll try to sum up some of my decisions briefly.
+
+I liked the idea of keeping the map at 2 floors for now and separate the map into two sections. The bottom floor is meant to be dangerous and offers high risk and high reward. The large central room is open from all sides and from the platforms above. I plan on having a key pickup in the center to encourage players to brave the treacherous lava-filled abyss to obtain substantial power. Using this power, they can either head up above and take out opponents on a more open arena, or move into a close-quarters area that aims to be a point of high action.
+
+My goal is to move players dynamically, by placing pickups around the map, I can adequately suit them for rushing into battle and obliterating their foes. That is what Quake is about at the end of the day, right?
+
 
 
