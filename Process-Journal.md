@@ -45,9 +45,9 @@ In Halo 3, weapons and other pickups are scattered throughout maps at set locati
 
 After all my research I think its time I make a quick mock-up on what I want Fate to look like. I'll post the images and describe my thought process below.
 
-![Bottom Floor](/images/bot.png)
+![Bottom Floor](images/bot.png)
 
-![Top Floor](/images/top.png)
+![Top Floor](images/top.png)
 
 I'll try to sum up some of my decisions briefly.
 
