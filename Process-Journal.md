@@ -25,7 +25,7 @@ Mike Stout - [Designing FPS Maps Part 1](https://www.ongamedesign.net/designing-
 
 Mike Stout - [Designing FPS Maps Part 2](https://www.ongamedesign.net/designing-fps-multiplayer-maps-part-2/)
 
-Emil Glans - [Level Design Key Terms)(https://learnleveldesign.com/design-theory/theory-and-concepts/)
+Emil Glans - [Level Design Key Terms](https://learnleveldesign.com/design-theory/theory-and-concepts/)
 
 # 10-3-2020
 
