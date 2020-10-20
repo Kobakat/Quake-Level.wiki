@@ -121,7 +121,7 @@ With the playtest over and my general analysis complete, let's examine some empi
 
 ![Q1](https://github.com/Kobakat/Quake-Level/blob/main/images/Q1.png)
 
-![Q2](https://github.com/Kobakat/Quake-Level/blob/main/images/Q1.png)
+![Q2](https://github.com/Kobakat/Quake-Level/blob/main/images/Q2.png)
 
 Pretty solid ratings for a first iteration! As expected, most feedback related to the long hallways that seemed to drag on for too long. With this playtest complete, it's time to make some tweaks.
 
