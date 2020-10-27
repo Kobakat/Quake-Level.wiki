@@ -199,4 +199,9 @@ I tried to keep the lighting consistent with the colors of stone. The exception 
 
 That about wraps up the creative process for this iterative Quake map. I certainly learned a lot about level design and building. I think my biggest take away is not to be afraid of failing on the first attempt. Iterating on a level is a much faster process than I expected and helped me identify the issues my level had before spending a lot of time polishing it. It also allows for the off chance to discover a new and fun mechanic when the rules are loose.
 
+By clicking on this thumbnail you can find a brief walkthrough of Edge where I discuss basic design decisions and philosophy.
+ 
+[![YouTube thumbnail](https://github.com/Kobakat/Quake-Level/blob/main/images/FinalOne.png)](https://www.youtube.com/watch?v=nW3O_NYABNA)
+
+
 And that's all. Thanks for reading this far! Feel free to contact me with any questions or comments!
