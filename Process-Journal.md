@@ -183,7 +183,7 @@ Center Room
 
 The nailgun room which I now like to call the light orb room.
 
-![Light Orb Room](https://github.com/Kobakat/Quake-Level/blob/main/images/FinalThree.png)
+![Light Orb Room](https://github.com/Kobakat/Quake-Level/blob/main/images/FinalThree.jpg)
 
 The window room
 
