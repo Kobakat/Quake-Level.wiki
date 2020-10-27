@@ -39,7 +39,7 @@ Compared to games like Halo and Call of Duty, moving throughout the game space f
 But no matter! It was a gameplay decision from my predecessors that feels fresh and, once you master it, empowering. This was an important piece of information to learn however because now I'll know I need to adjust the scale of my level to match the gameplay design. While bigger isn't always better, I'll make sure that the player isn't staring at walls with each input.
 
 ## Weapons and pickups seem to resemble Halo 3!
-In Halo 3, weapons and other pickups are scattered throughout maps at set locations. These weapons are powerful and completely shift your gameplay. To my delighted surprise, Quake does the same thing. I feel as if this gives me as a developer far more control over the gameplay pacing and balance. In the videos I watched, I noticed how powerful splash weapons such as the grenade launcher were. I've made note that I can use the pickups to create artificial tension or ease later. As I mentioned in my analysis of the Guardian level, these pickups can act as focal points themselves.
+In Halo 3, weapons and other pickups are scattered throughout maps at set locations. These weapons are powerful and completely shift your gameplay. To my delighted surprise, Quake does the same thing. I feel as if this gives me as a developer more control over the gameplay pacing and balance. In the videos I watched, I noticed how powerful splash weapons such as the grenade launcher were. I've made note that I can use the pickups to create artificial tension or ease later. As I mentioned in my analysis of the Guardian level, these pickups can act as focal points themselves.
 
 ## The first iteration of a top-down map
 
@@ -61,7 +61,7 @@ My goal is to move players dynamically, by placing pickups around the map, I can
 
 With a 2D mockup complete, it's time to create a grey box level to rapidly test the flow of the map and ensure there are not any fundamental flaws before I start texturing, lighting, and balancing pickups. Without further ado, let's take a look at some pictures
 
-The upper level of the what I like to call the "Lava atrium"
+The upper level of what I like to call the "Lava atrium"
 
 ![Upper level atrium](https://github.com/Kobakat/Quake-Level/blob/main/images/GBOne1.png)
 
@@ -99,7 +99,7 @@ The original Top-Down sketch was rather ambiguous so here's an updated one to ma
 
 ## The first round of playtests
 
-To determine what flaws the map had, I and three others loaded up Edge and played a for about a half-hour.
+To determine what flaws the map had, I and three others loaded up Edge and played for a half-hour.
 
 ## The Good
 
@@ -155,3 +155,48 @@ Lastly, here's an update on the top-down layout. There are a few new pickups on 
 
 ![Bottom](https://github.com/Kobakat/Quake-Level/blob/main/images/TopV3.png)
 
+# 10-22-2020
+
+## Round two playtests
+
+During the second round of playtests, everyone playing found themselves fighting each other much more in the central room and the nailgun seemed much more powerful in the tighter corners. When comparing player feedback from the previous playtest, there is a noticeable increase in both the ease of finding players and their perception of strategically placed weapons.
+
+![Data](https://github.com/Kobakat/Quake-Level/blob/main/images/DataOne.png)
+
+![Data](https://github.com/Kobakat/Quake-Level/blob/main/images/DataTwo.png)
+
+By breaking up the long hallways, players naturally move towards the center sparking lots of fighting. The nailgun becomes much more relevant and as such encourages players to move back to that side of the map. The primary desire for the grenade launcher hasn't changed so players find themselves moving back and forth for a dynamic session of gameplay. Edge has solidified its identity and now only needs the treatment of lighting and texturing. This will help make each room more distinguishable and gives me a better chance to manufacture focal points.
+
+# 10-27-2020
+
+## A makeover
+
+I'll start this entry by showing off a few pictures of Edge in-game and give a small explanation of my decisions below.
+
+The Lava Atrium
+
+![Lava Atrium](https://github.com/Kobakat/Quake-Level/blob/main/images/FinalOne.png)
+
+Center Room
+
+![Center Room](https://github.com/Kobakat/Quake-Level/blob/main/images/FinalTwo.png)
+
+The nailgun room which I now like to call the light orb room.
+
+![Light Orb Room](https://github.com/Kobakat/Quake-Level/blob/main/images/FinalThree.png)
+
+The window room
+
+![Window Room](https://github.com/Kobakat/Quake-Level/blob/main/images/FinalFour.png)
+
+## Focal Points
+
+My primary role was to make each area look distinct but still have a stake in the dungeon-like thematic Quake is known for. I chose this basalt colored rock to line the lava atrium because I felt it made thematic sense. From there I decided to "Lerp" the color from one side of Edge to the other. The lava atrium is very dark, the center area uses a darkish brown, and the light orb room uses a light stone. These textures help distinguish areas from one another and help improve the readability and navigation of Edge.
+
+I tried to keep the lighting consistent with the colors of stone. The exception is of course the lava pit which should be a bit brighter. Players shouldn't notice any sharp shadow definition but can still see the light level shift from room to room.
+
+## A Finale
+
+That about wraps up the creative process for this iterative Quake map. I certainly learned a lot about level design and building. I think my biggest take away is not to be afraid of failing on the first attempt. Iterating on a level is a much faster process than I expected and helped me identify the issues my level had before spending a lot of time polishing it. It also allows for the off chance to discover a new and fun mechanic when the rules are loose.
+
+And that's all. Thanks for reading this far! Feel free to contact me with any questions or comments!
